@@ -82,6 +82,22 @@
       list-style: none;
     }
 
+    .news {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .news li {
+      display: grid;
+      grid-template-columns: 9.5rem 1fr;
+      gap: 1.25rem;
+      padding: 1.15rem 0;
+      border-top: 1px solid var(--rule);
+    }
+
+    .news li:last-child { border-bottom: 1px solid var(--rule); }
+
     .appointments li {
       display: grid;
       grid-template-columns: 9.5rem 1fr;
@@ -192,6 +208,11 @@
         gap: 0.2rem;
       }
 
+      .news li {
+        grid-template-columns: 1fr;
+        gap: 0.2rem;
+      }
+
       nav { flex-direction: column; align-items: flex-start; }
     }
 
@@ -229,6 +250,20 @@
         current research focuses on moiré physics, the fractional quantum Hall
         effect, and network models.
       </p>
+    </section>
+
+    <section aria-labelledby="news-heading">
+      <h2 id="news-heading">News &amp; updates</h2>
+      <ol class="news">
+        <li>
+          <span class="dates"><time datetime="2026-10">Oct 2026</time></span>
+          <span>Our review, “<a href="https://doi.org/10.1038/s42254-026-00970-5">van der Waals Josephson junctions for quantum science and technology</a>,” was featured on the cover of the <a href="https://www.nature.com/natrevphys/volumes/8/issues/10" target="_blank" rel="noopener noreferrer">October issue of <em>Nature Reviews Physics</em></a>.</span>
+        </li>
+        <li>
+          <span class="dates"><time datetime="2026-09">Sep 2026</time></span>
+          <span>Joined Indiana University Bloomington as a postdoctoral researcher.</span>
+        </li>
+      </ol>
     </section>
 
     <section aria-labelledby="data-heading">
